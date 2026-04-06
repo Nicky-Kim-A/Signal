@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.env
+.env.local
+.env*.local
+dist/
+out/
+.turbo/
+*.log
+.DS_Store
+.vercel
